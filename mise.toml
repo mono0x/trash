@@ -1,6 +1,6 @@
 [tools]
 "github:jdx/arbitre" = "3.1.0"
-"github:secretlint/secretlint" = { version = "14.0.0", bin = "secretlint" }
+"github:secretlint/secretlint" = { version = "15.2.0", bin = "secretlint" }
 dprint = "0.63.0"
 go = "1.27.3"
 hk = "2.15.0"
