@@ -2,7 +2,7 @@ module github.com/mono0x/trash
 
 go 1.26.10
 
-require github.com/ebitengine/purego v0.11.2
+require github.com/ebitengine/purego v0.11.3
 
 require (
 	github.com/BurntSushi/toml v1.4.1-0.20240526193622-a339e1f7089c // indirect
