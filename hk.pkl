@@ -7,13 +7,7 @@ steps {
     glob = "**/*.{json,jsonc,md,yaml,yml,toml}"
   }
   ["go-fmt"] = Builtins.go_fmt
-  ["pkl"] = (Builtins.pkl) {
-    check = new CommandSpec {
-      command = "pkl eval --external-module-reader 'hk=mise exec -- hk read' {{files}} >/dev/null"
-      effect = "read"
-    }
-  }
-  ["pkl-format"] = Builtins.pkl_format
+  ["hk-validate"] = Builtins.hk_validate
   ["arbitre"] {
     glob = ".github/{actions,workflows}/**/*.{yaml,yml}"
     batch = true
